@@ -6,7 +6,7 @@
 
 Você me envia uma planilha de vendas, um catálogo de produtos ou uma base de contatos. Eu devolvo os dados no formato combinado, com os totais conferidos e uma lista das linhas que precisam da sua decisão.
 
-[**Avaliar meu lote pelo WhatsApp ↗**](https://wa.me/5561996786640?text=Ol%C3%A1%2C%20Lucas%21%20Quero%20avaliar%20um%20lote.%20Sistema%3A%20__%20%7C%20Volume%3A%20__%20%7C%20Prazo%3A%20__)　·　[LinkedIn](https://www.linkedin.com/in/lucas-gomes-de-oliveira-75b234107/)　·　[E-mail](mailto:lucasgomescomp@hotmail.com)
+[**Ver portfólio**](https://euolucasgomes.github.io/lgl-automacoes-portfolio/)　·　[**Testar as 7 demonstrações**](https://euolucasgomes.github.io/lgl-automacoes-portfolio/#lab)　·　[**Avaliar meu lote pelo WhatsApp ↗**](https://wa.me/5561996786640?text=Ol%C3%A1%2C%20Lucas%21%20Quero%20avaliar%20um%20lote.%20Sistema%3A%20__%20%7C%20Volume%3A%20__%20%7C%20Prazo%3A%20__)　·　[LinkedIn](https://www.linkedin.com/in/lucas-gomes-de-oliveira-75b234107/)　·　[E-mail](mailto:lucasgomescomp@hotmail.com)
 
 ## O que posso preparar para sua equipe
 
