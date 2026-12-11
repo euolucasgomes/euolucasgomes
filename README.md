@@ -1,281 +1,72 @@
+![Lucas Gomes Labs — Automação de dados e processos](./assets/lgl-dados.svg)
+
 # Lucas de Oliveira
-<h3 align="left">Backend Engineer em formação | Java • Spring Boot • APIs REST • SQL • Docker</h3>
 
-<p align="left">
-  <a href="mailto:lucasgomescomp@hotmail.com">
-    <img src="https://img.shields.io/badge/Email-lucasgomescomp%40hotmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/lucas-gomes-de-oliveira-75b234107/">
-    <img src="https://img.shields.io/badge/LinkedIn-Lucas%20de%20Oliveira-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/euolucasgomes">
-    <img src="https://img.shields.io/badge/GitHub-euolucasgomes-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <img src="https://img.shields.io/badge/Location-Bras%C3%ADlia%2C%20Brasil-0F62FE?style=flat-square" alt="Localização"/>
-  <img src="https://img.shields.io/badge/Focus-Backend%20Engineering-2D3A40?style=flat-square" alt="Focus"/>
-</p>
+**Automatizo tarefas repetitivas e libero seu tempo para crescer e lucrar mais.**
 
----
+Você me envia uma planilha de vendas, um catálogo de produtos ou uma base de contatos. Eu devolvo os dados no formato combinado, com os totais conferidos e uma lista das linhas que precisam da sua decisão.
+
+[**Avaliar meu lote pelo WhatsApp ↗**](https://wa.me/5561996786640?text=Ol%C3%A1%2C%20Lucas%21%20Quero%20avaliar%20um%20lote.%20Sistema%3A%20__%20%7C%20Volume%3A%20__%20%7C%20Prazo%3A%20__)　·　[LinkedIn](https://www.linkedin.com/in/lucas-gomes-de-oliveira-75b234107/)　·　[E-mail](mailto:lucasgomescomp@hotmail.com)
+
+## O que posso preparar para sua equipe
+
+| Você envia | Eu entrego |
+| --- | --- |
+| Catálogo do fornecedor para Bling ou TikTok Shop | Tabela com códigos, descrições e preços padronizados. Itens repetidos e atributos ausentes ficam sinalizados. |
+| Contatos para RD Station Marketing ou CRM | CSV com a origem dos leads ou a organização de cada contato, conforme o destino. Telefones divergentes ficam separados para conferência. |
+| Extrato, documentos e plano de contas para Domínio | Relação de pendências e, após a revisão do lote e do layout, TXT com débitos, créditos e históricos. |
+| Vendas em Excel ou CSV | Base organizada e painel com vendas por canal, quantidade de pedidos e ticket médio. |
+
+## Laboratório de Automações
+
+Abra os exemplos para conferir como trato cada situação. Os dados são fictícios.
+
+<details>
+<summary><strong>Produtos · Por que só 4 de 6 linhas entraram no CSV?</strong></summary>
+
+| Entrada | Conferência | Destino |
+| --- | --- | --- |
+| ` ac-01` · Caneca verde · 29,9 | Código e preço padronizados | `AC-01` · Caneca verde · R$ 29,90 |
+| `Ac-01` · Caneca verde · 29,90 | Mesmo código após a limpeza | Revisar duplicidade |
+| `LT-03` · Luminária · sem preço | Falta confirmar o valor com o fornecedor | Revisar preço |
+
+As outras três linhas passaram na conferência. O relatório explica o motivo de cada exclusão.
+
+</details>
+
+<details>
+<summary><strong>CRM · Mesmo e-mail, dois telefones. Qual fica?</strong></summary>
+
+A primeira ficha traz `ANA@EXAMPLE.TEST` e telefone final 0011. A segunda traz `ana@example.test` e final 0033. Depois de padronizar o e-mail, preservo a primeira ficha e sinalizo a divergência. A equipe escolhe o telefone correto antes de substituir o cadastro.
+
+</details>
+
+<details>
+<summary><strong>Domínio · Como uma despesa pode aparecer duas vezes?</strong></summary>
+
+Uma transferência de R$ 200 em abril quitou uma duplicata já registrada em março. Depois de conferir o documento, o lançamento baixa a obrigação com o fornecedor e registra a saída do banco. A despesa continua em março.
+
+Neste exemplo, o TXT completo só é liberado depois de conferir a duplicata e vincular a nota de outra compra. São seis movimentos, com R$ 1.797,40 em débitos e o mesmo total em créditos.
+
+</details>
+
+<details>
+<summary><strong>Vendas · Quanto veio de cada canal?</strong></summary>
+
+Oito pedidos somam **R$ 1.890,00**. A loja responde por R$ 930,00 e o site por R$ 960,00. O ticket médio geral é R$ 236,25.
+
+Se as vendas do site crescerem 10%, o canal chegaria a R$ 1.056,00. Essa simulação fica separada dos valores calculados sobre os pedidos.
+
+</details>
+
+A compatibilidade de cada importação depende do modelo vigente e de um teste no sistema de destino.
 
 ## Sobre mim
 
-Sou um profissional em transição para **Engenharia de Software Backend**, com background sólido em **contabilidade** e foco na construção de sistemas com **regras de negócio, APIs, integrações, processamento assíncrono, consistência transacional e arquitetura limpa**.
+Trabalho com contabilidade, análise de dados e tecnologia em Brasília. A experiência com conciliações e fechamentos orienta meu trabalho de automação. Quero que sua equipe consiga rastrear cada valor até a origem e entender o que ficou pendente.
 
-Estou estruturando meu portfólio com foco em **Java e Spring Boot**, desenvolvendo projetos que simulam cenários reais de times de engenharia, com atenção especial para:
+**Ferramentas que utilizo** · Python, JavaScript, SQL, Excel e APIs REST.
 
-- **APIs REST orientadas a domínio**
-- **autenticação e autorização**
-- **processamento assíncrono e mensageria**
-- **batch processing**
-- **observabilidade, testes e documentação**
-- **organização profissional de projeto no GitHub**
+## Quer avaliar uma rotina?
 
-Meu objetivo é atuar como **Backend Júnior / Trainee**, inicialmente em ambientes de engenharia fortes, e evoluir para contextos mais robustos como **mercado financeiro, cooperativas de crédito, fintechs, bancos e grandes empresas de tecnologia**.
-
----
-
-## Posicionamento profissional
-
-Este GitHub está sendo construído para demonstrar:
-
-- capacidade de evoluir em **backend enterprise**
-- pensamento orientado a **engenharia de software**
-- organização de projetos com fluxo próximo ao mercado real
-- consistência na construção de sistemas com foco em **negócio + qualidade técnica**
-- progressão intencional de projetos gerais para cenários mais robustos e críticos
-
-Meu diferencial está na combinação entre:
-
-- **visão de negócio**
-- **disciplina operacional**
-- **background financeiro/contábil**
-- **formação prática em backend**
-- **construção pública e estruturada da jornada**
-
----
-
-## Objetivo de carreira
-
-Estou buscando oportunidades como:
-
-- **Backend Júnior**
-- **Backend Trainee**
-- **Software Engineer Intern / Junior Backend**
-- oportunidades **remotas**
-- oportunidades **presenciais em Brasília/DF**
-- empresas com cultura de engenharia forte e espaço para evolução de longo prazo
-
-Tenho interesse especial em ambientes como:
-
-- setor financeiro
-- cooperativas de crédito
-- fintechs
-- empresas SaaS
-- plataformas de pagamento
-- grandes empresas com operação digital robusta
-
----
-
-## Stack principal
-
-### Backend
-- **Java**
-- **Spring Boot**
-- **REST APIs**
-- **Spring Validation**
-- **tratamento de erros**
-- **Swagger / OpenAPI**
-
-### Banco de dados
-- **PostgreSQL**
-- **MySQL**
-
-### Ferramentas e fluxo
-- **Git**
-- **GitHub**
-- **Docker**
-
-### Fundamentos de engenharia
-- **POO**
-- **SOLID**
-- **Clean Architecture enxuta**
-- **modelagem de domínio**
-- **boas práticas de organização de código**
-- **documentação técnica**
-- **controle de versionamento profissional**
-
----
-
-## Tecnologias em evolução no portfólio
-
-- Spring Security
-- JPA / Hibernate
-- Redis
-- Kafka
-- Spring Batch
-- Testcontainers
-- JUnit
-- testes de integração
-- GitHub Actions / CI
-- observabilidade com Micrometer
-- fluxo profissional com Issues, Milestones, Branches e Pull Requests
-
----
-
-## Conhecimento complementar
-
-Além da trilha principal em Java backend, também tenho experiência com:
-
-- **Python** para automação de processos
-- **Pandas** e **Openpyxl** para tratamento de dados
-- rotinas ligadas a **dados financeiros e operacionais**
-- visão de negócio fortalecida por experiência em **contabilidade e finanças**
-
-Isso reforça minha capacidade de entender não só o código, mas também o **contexto real do problema que o software resolve**.
-
----
-
-## Ferramentas
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java" title="Java"/>
-  <img src="https://skillicons.dev/icons?i=spring" title="Spring Boot"/>
-  <img src="https://skillicons.dev/icons?i=postgres" title="PostgreSQL"/>
-  <img src="https://skillicons.dev/icons?i=mysql" title="MySQL"/>
-  <img src="https://skillicons.dev/icons?i=docker" title="Docker"/>
-  <img src="https://skillicons.dev/icons?i=git" title="Git"/>
-  <img src="https://skillicons.dev/icons?i=github" title="GitHub"/>
-  <img src="https://skillicons.dev/icons?i=python" title="Python"/>
-</p>
-
----
-
-## Projetos em destaque
-
-### 1. Auth & Access Service
-**Repositório:** <a href="https://github.com/euolucasgomes/auth-access-service">`auth-access-service`</a>  
-**Stack:** Java, Spring Boot, Spring Security, PostgreSQL, Redis, JUnit, Testcontainers, Docker  
-**Descrição:** Serviço backend de autenticação e autorização com foco em segurança, controle de acesso e boas práticas de engenharia backend.  
-**Destaques:**
-- cadastro e login com JWT
-- refresh token e RBAC
-- validação e tratamento de erros
-- testes automatizados
-- documentação com Swagger/OpenAPI
-
----
-
-### 2. Order Management API
-**Repositório:** <a href="https://github.com/euolucasgomes/order-management-api">`order-management-api`</a>  
-**Stack:** Java, Spring Boot, PostgreSQL, JPA/Hibernate, Docker, JUnit  
-**Descrição:** API para gerenciamento de pedidos com catálogo de produtos, estoque, carrinho e fluxo de status.  
-**Destaques:**
-- modelagem de domínio
-- regras de negócio
-- controle de estoque
-- ciclo de vida do pedido
-- estrutura com foco em backend enterprise
-
----
-
-### 3. Notification Hub
-**Repositório:** <a href="https://github.com/euolucasgomes/notification-hub">`notification-hub`</a>  
-**Stack:** Java, Spring Boot, Kafka, PostgreSQL, Redis, Docker  
-**Descrição:** Plataforma backend de notificações assíncronas com fila, retries, dead-letter queue e rastreabilidade de entregas.  
-**Destaques:**
-- arquitetura orientada a eventos
-- processamento assíncrono
-- retries e DLQ
-- idempotência
-- foco em resiliência e observabilidade
-
----
-
-### 4. Statement Ledger Lite
-**Repositório:** <a href="https://github.com/euolucasgomes/statement-ledger-lite">`statement-ledger-lite`</a>  
-**Stack:** Java, Spring Boot, PostgreSQL, Redis, JPA/Hibernate, Docker  
-**Descrição:** Serviço de contas, saldo, extrato e transferências com foco em consistência transacional, auditoria e modelagem de domínio financeiro.  
-**Destaques:**
-- depósitos, saques e transferências internas
-- extrato e histórico de movimentações
-- idempotência em operações críticas
-- base voltada para sistemas financeiros
-
----
-
-### 5. Reconciliation Batch
-**Repositório:** <a href="https://github.com/euolucasgomes/reconciliation-batch">`reconciliation-batch`</a>  
-**Stack:** Java, Spring Boot, Spring Batch, PostgreSQL, Docker, JUnit  
-**Descrição:** Sistema de importação e conciliação de transações com processamento em lote, detecção de divergências e histórico de execuções.  
-**Destaques:**
-- ingestão de arquivos e parsing
-- motor de conciliação
-- relatórios de inconsistência
-- aderência a cenários enterprise e financeiros
-
----
-
-### 6. Payments Authorizer
-**Repositório:** <a href="https://github.com/euolucasgomes/payments-authorizer">`payments-authorizer`</a>  
-**Stack:** Java, Spring Boot, Kafka, Redis, PostgreSQL, Docker, Micrometer  
-**Descrição:** Serviço backend para autorização de transações com regras de negócio, eventos, rastreabilidade e foco em confiabilidade operacional.  
-**Destaques:**
-- aprovação e negação de transações
-- idempotência e reprocessamento
-- fluxo orientado a eventos
-- observabilidade
-- visão de sistemas críticos
-
----
-
-## Atualmente construindo
-
-Estou montando esses projetos com uma abordagem mais próxima de times reais de engenharia, incluindo:
-
-- backlog organizado no GitHub
-- issues, milestones e sprints
-- branches separadas por feature, fix, docs e refactor
-- pull requests com escopo claro
-- commits padronizados com Conventional Commits
-- documentação técnica
-- testes automatizados
-- integração contínua
-- publicações de progresso no LinkedIn em português e inglês
-
-A proposta deste portfólio é mostrar não apenas código, mas também **processo, disciplina e evolução profissional**.
-
----
-
-## Princípios que guiam meus projetos
-
-Busco construir software com foco em:
-
-- clareza arquitetural
-- responsabilidade bem separada
-- código sustentável
-- simplicidade com intenção
-- evolução incremental
-- aderência a cenários reais de negócio
-
-Meu objetivo não é só “fazer funcionar”, mas evoluir como alguém que pensa software de forma mais próxima da engenharia.
-
----
-
-## Estatísticas do GitHub
-<p align="left">
-  <a href="https://github.com/euolucasgomes">
-    <img height="160em" src="https://github-readme-stats.vercel.app/api?username=euolucasgomes&show_icons=true&count_private=true&title_color=0F62FE&text_color=2D3A40&icon_color=0F62FE&bg_color=FFFFFF&hide_border=true" />
-    <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=euolucasgomes&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0F62FE&text_color=2D3A40" />
-  </a>
-</p>
-
----
-
-## Conecte-se comigo
-<p align="left">
-  <a href="[https://www.linkedin.com/in/lucas-gomes-de-oliveira-75b234107/](https://www.linkedin.com/in/euolucasgomes/)" title="LinkedIn">
-    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://wa.me/5561996786640" title="WhatsApp">
-    <img src="https://img.shields.io/badge/-WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
-  </a>
-</p>
+[**Fale comigo pelo WhatsApp**](https://wa.me/5561996786640?text=Ol%C3%A1%2C%20Lucas%21%20Quero%20avaliar%20uma%20amostra%20fict%C3%ADcia.) e informe o sistema, o volume e o prazo. Avalio gratuitamente até 10 linhas fictícias de uma aba e aponto até três problemas. Não envie dados pessoais, documentos reais ou senhas nessa etapa.
